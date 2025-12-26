@@ -41,6 +41,7 @@ There are a few differences between how a Seal is normally defined and how a Bad
 * `unique`: Set this to true if you want this badge to only be applied to one Joker at a time. If set to true and a Joker has this badge, the associated badge applier will not appear in the shop until the Joker gains a different badge or gets sold.
 
 You don't have to worry about the Badge potentially showing up on normal Cards, as they can only be applied via the Badge Appliers.
+The way you implement the badge is outside the scope of this tutorial, but a badge can have the same contexts as any Joker. It essentially acts as a second ability for a Joker.
 
 # Done!
 You should be done! Thanks to some coding magic, any time you define a new Badge, the mod will automatically make an appropriate consumable card for the badge applier. You can check the mod to see if your custom badges loaded. They should be at the very end of the list.
