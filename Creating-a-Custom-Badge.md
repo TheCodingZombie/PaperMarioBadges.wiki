@@ -32,11 +32,11 @@ SMODS.Atlas { -- All Appliers
 ## Then define each badge as a `SMODS.Seal`
 There are a few differences between how a Seal is normally defined and how a Badge is defined, or rather, extra variables: 
 
-`badge`: This must be set to `true` always so that the game/mod knows that this seal is a badge.
-`cns_atlas`: This is the atlas for the badge appliers.
-`cns_pos`: This is the position on the badge applier atlas that the card is on. If left empty, it defaults to the `pos` of the badge itself.
-`cost`: Seals don't normally have a cost, but if this variable is set, the associated badge applier will automatically have this cost variable. Instead, it will default to costing $3.
-`unique`: Set this to true if you want this badge to only be applied to one Joker at a time. If set to true and a Joker has this badge, the associated badge applier will not appear in the shop until the Joker gains a different badge or gets sold.
+* `badge`: This must be set to `true` always so that the game/mod knows that this seal is a badge.
+* `cns_atlas`: This is the atlas for the badge appliers.
+* `cns_pos`: This is the position on the badge applier atlas that the card is on. If left empty, it defaults to the `pos` of the badge itself.
+* `cost`: Seals don't normally have a cost, but if this variable is set, the associated badge applier will automatically have this cost variable. Instead, it will default to costing $3.
+* `unique`: Set this to true if you want this badge to only be applied to one Joker at a time. If set to true and a Joker has this badge, the associated badge applier will not appear in the shop until the Joker gains a different badge or gets sold.
 
 You don't have to worry about the Badge potentially showing up on normal Cards, as they can only be applied via the Badge Appliers.
 
