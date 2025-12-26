@@ -1,7 +1,9 @@
 # Creating Your Own Badges
-So, you want to create your own badges. Well, it should be pretty easy! There is a dedicated folder in the mod that allows you to place all of your custom badges in, which is aptly named `/custom/`. Each file should just be a bunch of `SMODS.Seal` in a row. You will also need to provide an image file for both the badge atlas and the badge applier atlas, and you may need to put the localization into the `SMODS.Seal` object itself, since this project does not currently support additional localization files. All images should be 71x95 px per card image.
+So, you want to create your own badges. Well, it should be pretty easy! There is a dedicated folder in the mod that allows you to place all of your custom badges in, which is aptly named `/custom/`. 
 
-## To Start: Add the `SMODS.Atlas` Definitions
+Each file should just be a bunch of `SMODS.Seal` in a row. You will also need to provide an image file for both the badge atlas and the badge applier atlas, and you may need to put the localization into the `SMODS.Seal` object itself, since this project does not currently support additional localization files. All images should be 71x95 px per card image.
+
+## To Start: Create a file in `custom/` and add the `SMODS.Atlas` Definitions
 I don't actually know if the order matters, but it is preferable to load the atlas before the Badges so that the Badges know what atlas image to use. You may have to drop the atlas images in the assets folder for proper loading.
 
 Example from the mod itself:
@@ -29,7 +31,7 @@ SMODS.Atlas { -- All Appliers
 }
 ```
 
-## Then define each badge as a `SMODS.Seal`
+## Then define each badge as a `SMODS.Seal` in the same file
 There are a few differences between how a Seal is normally defined and how a Badge is defined, or rather, extra variables: 
 
 * `badge`: This must be set to `true` always so that the game/mod knows that this seal is a badge.
