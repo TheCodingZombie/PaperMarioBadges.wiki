@@ -2,7 +2,7 @@ So, you want to create your own badges. Well, it should be pretty easy! There is
 
 Each file should just be a bunch of `SMODS.Seal` in a row. You will also need to provide an image file for both the badge atlas and the badge applier atlas, and you may need to put the localization into the `SMODS.Seal` object itself, since this project does not currently support additional localization files. All images should be 71x95 px per card image.
 
-## To Start: Create a file in `custom/` and add the `SMODS.Atlas` Definitions
+# To Start: Create a file in `custom/` and add the `SMODS.Atlas` Definitions
 Create a `.lua` file in the `custom/` directory with any name you want. Then, add the two SMODS.Atlas definitions for the Badges and the Appliers respectively.
 I don't actually know if the order matters, but it is preferable to load the atlas before the Badges so that the Badges know what atlas image to use. You may have to drop the atlas images in the assets folder for proper loading.
 
@@ -31,7 +31,7 @@ SMODS.Atlas { -- All Appliers
 }
 ```
 
-## Then define each badge as a `SMODS.Seal` in the same file
+# Then define each badge as a `SMODS.Seal` in the same file
 There are a few differences between how a Seal is normally defined and how a Badge is defined, or rather, extra variables: 
 
 * `badge`: This must be set to `true` always so that the game/mod knows that this seal is a badge.
@@ -42,5 +42,5 @@ There are a few differences between how a Seal is normally defined and how a Bad
 
 You don't have to worry about the Badge potentially showing up on normal Cards, as they can only be applied via the Badge Appliers.
 
-## Done!
+# Done!
 You should be done! Thanks to some coding magic, any time you define a new Badge, the mod will automatically make an appropriate consumable card for the badge applier. You can check the mod to see if your custom badges loaded. They should be at the very end of the list.
