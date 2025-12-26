@@ -1,4 +1,3 @@
-# Creating Your Own Badges
 So, you want to create your own badges. Well, it should be pretty easy! There is a dedicated folder in the mod that allows you to place all of your custom badges in, which is aptly named `/custom/`. 
 
 Each file should just be a bunch of `SMODS.Seal` in a row. You will also need to provide an image file for both the badge atlas and the badge applier atlas, and you may need to put the localization into the `SMODS.Seal` object itself, since this project does not currently support additional localization files. All images should be 71x95 px per card image.
